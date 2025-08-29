@@ -1,0 +1,2 @@
+# Smart Money — Whitepaper (Vart)
+
